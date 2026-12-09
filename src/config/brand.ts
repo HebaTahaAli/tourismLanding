@@ -1,4 +1,4 @@
 export const brandConfig = {
     name : " Company name",
-    logo : "/images/logo.png"
+    logo : "/images/logo.jpg"
 }
